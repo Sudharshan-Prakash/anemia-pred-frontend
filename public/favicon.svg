@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="softShadow">
+      <feDropShadow dx="0" dy="4" stdDeviation="10" flood-color="#000000" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- Black background rounded square -->
+  <rect x="0" y="0" width="512" height="512" rx="100" ry="100" fill="#111111"/>
+
+  <!-- Clean white S -->
+  <text
+    x="256" y="360"
+    text-anchor="middle"
+    font-family="'Helvetica Neue', Helvetica, Arial, sans-serif"
+    font-size="330"
+    font-weight="700"
+    fill="#ffffff"
+    letter-spacing="-10"
+  >S</text>
+</svg>
